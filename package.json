@@ -1,0 +1,27 @@
+{
+  "name": "source-asia-assignment",
+  "version": "1.0.0",
+  "description": "Source Asia Backend Assignment: Rate-Limited API & Product Catalog with Media",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "express",
+    "rate-limit",
+    "sliding-window-log",
+    "product-catalog",
+    "in-memory"
+  ],
+  "author": "Antigravity",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
